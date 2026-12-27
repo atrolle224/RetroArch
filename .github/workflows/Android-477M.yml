@@ -37,7 +37,7 @@ jobs:
         CORES: >-
           dosbox_pure fceumm nestopia snes9x mgba gambatte genesis_plus_gx picodrive
           mednafen_ngp mednafen_pce_fast mednafen_wswan stella handy pcsx_rearmed
-          swanstation mupen64plus_next_gles3 ppsspp melonds fbneo mame2003_plus
+          swanstation mupen64plus_next_gles3 ppsspp melonds fbneo mame2003_plus flycast
       run: |
         a=pkg/android/phoenix/assets/rg477m/RetroArch
         mkdir -p "$a"
@@ -70,7 +70,7 @@ jobs:
         CORES: >-
           dosbox_pure fceumm nestopia snes9x mgba gambatte genesis_plus_gx picodrive
           mednafen_ngp mednafen_pce_fast mednafen_wswan stella handy pcsx_rearmed
-          swanstation mupen64plus_next_gles3 ppsspp melonds fbneo mame2003_plus
+          swanstation mupen64plus_next_gles3 ppsspp melonds fbneo mame2003_plus flycast
       run: |
         mkdir -p pkg/android/phoenix-common/libs/arm64-v8a
         for core in $CORES; do
